@@ -51,7 +51,7 @@ jobs:
         id: app-token
         uses: actions/create-github-app-token@v3
         with:
-          app-id: ${{ secrets.BOT_APP_ID }}
+          client-id: Iv23liCDQHGQVKPD1b41
           private-key: ${{ secrets.BOT_APP_PRIVATE_KEY }}
 
       - name: release-please
@@ -97,7 +97,7 @@ jobs:
         if: ${{ steps.release.outputs.releases_created == 'true' }}
         uses: actions/create-github-app-token@v3
         with:
-          app-id: ${{ secrets.BOT_APP_ID }}
+          client-id: Iv23liCDQHGQVKPD1b41
           private-key: ${{ secrets.BOT_APP_PRIVATE_KEY }}
           owner: cresset-tools
           repositories: magebuild
